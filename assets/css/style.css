@@ -46,7 +46,7 @@ p{margin:0 0 1em}
 
 /* Hero */
 .hero{position:relative;background:var(--green);color:#f3eedb;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;background:url("../img/pattern-diamond.png") repeat;background-size:128px 160px;opacity:.07;z-index:-1}
+.hero::before{content:"";position:absolute;inset:0;background:url("../img/pattern-geo.svg") repeat;background-size:120px 120px;opacity:.09;z-index:-1}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:radial-gradient(60% 100% at 50% 100%,rgba(212,178,94,.10),transparent 70%);z-index:-1}
 .hero .container{display:grid;gap:2.2rem;padding-block:3rem 3.4rem;align-items:center}
 @media (min-width:900px){.hero .container{grid-template-columns:1.15fr .85fr;padding-block:4.5rem 5rem;gap:3rem}}
@@ -102,7 +102,7 @@ section{padding-block:3.4rem}
 
 /* CTA band */
 .cta{background:var(--green);color:#f3eedb;position:relative;overflow:hidden;isolation:isolate;text-align:center}
-.cta::before{content:"";position:absolute;inset:0;background:url("../img/pattern-diamond.png") repeat;background-size:128px 160px;opacity:.07;z-index:-1}
+.cta::before{content:"";position:absolute;inset:0;background:url("../img/pattern-geo.svg") repeat;background-size:120px 120px;opacity:.09;z-index:-1}
 .cta h2{color:#fbf6e6}
 .cta p{color:#e6e0c9}
 .cta .stores{justify-content:center}
@@ -110,7 +110,7 @@ section{padding-block:3.4rem}
 
 /* Legal / support pages */
 .page-hero{background:var(--green);color:#f3eedb;position:relative;overflow:hidden;isolation:isolate;padding-block:2.6rem}
-.page-hero::before{content:"";position:absolute;inset:0;background:url("../img/pattern-diamond.png") repeat;background-size:128px 160px;opacity:.07;z-index:-1}
+.page-hero::before{content:"";position:absolute;inset:0;background:url("../img/pattern-geo.svg") repeat;background-size:120px 120px;opacity:.09;z-index:-1}
 .page-hero h1{color:#fbf6e6;margin-bottom:.3em}
 .page-hero .meta{color:var(--gold-soft);margin:0}
 .doc{display:grid;gap:2rem;padding-block:2.4rem 3.5rem}
